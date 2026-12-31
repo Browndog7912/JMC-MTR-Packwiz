@@ -1,0 +1,13 @@
+name = "Exposure Catalog"
+filename = "exposure_catalog-fabric-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PWcQ3kcp/versions/KKyoXSWN/exposure_catalog-fabric-1.20.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "9f1c172c7352b79af0b58712266d135ed397ad4147a4a0392a83866b888b609b7ff5ed40da429b45594d850b5d48df9b3fe0e36aa93f8e11a15a5df782528f9a"
+
+[update]
+[update.modrinth]
+mod-id = "PWcQ3kcp"
+version = "KKyoXSWN"

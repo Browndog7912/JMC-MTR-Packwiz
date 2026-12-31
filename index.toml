@@ -35,6 +35,11 @@ hash = "6fe60df72c8e240b3b0afab8ac678dac13caf8fe2f4a8acdc778005d33050f61"
 metafile = true
 
 [[files]]
+file = "mods/ccsecureboot.pw.toml"
+hash = "650c41afe472218943067b5fb4a2a28617171af85dafa7f1b933b5f142535487"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "f0ebc6f7e537ee050f9df2d39ebd3897e20323b4a7b91c844d784ec123989859"
 metafile = true
@@ -95,6 +100,21 @@ hash = "21c3264543db261d2b7fca1b0debbae16d11a1945999ff1dfa51551fec381bbf"
 metafile = true
 
 [[files]]
+file = "mods/exposure-catalog.pw.toml"
+hash = "f5c96cee407f299df2ce2ac7b9bb18fae0e1253915f30116e914fa64f04fd79c"
+metafile = true
+
+[[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "e51650b02716c765a0e8d45d3d43aa680275a860d58b344f4f430a459693a6f9"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "723bc6c24ec0650c914d48584b842b3e05b3466140e0ebdee4effa212f075ab3"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "ff618f9445ab7569f63afe7869bce88851242db672f46a3ad927525f66ec548c"
 metafile = true
@@ -122,6 +142,11 @@ metafile = true
 [[files]]
 file = "mods/filters-api.pw.toml"
 hash = "69dbd4e31e660d82976083eeb8dc363ae0e35e48d23af2b614f810f77a9bc206"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "adea09f1e1b05da68cf7407992a9391b15985acf5465a888e54ae076dbd543ab"
 metafile = true
 
 [[files]]
