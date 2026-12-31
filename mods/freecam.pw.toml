@@ -11,3 +11,7 @@ hash = "82aa4e926b564476fed5a07a52811c9c28c348f5506c4b5648c4979bf6fa69033c86ff15
 [update.modrinth]
 mod-id = "XeEZ3fK2"
 version = "dKy60O1Y"
+
+[option]
+optional = true
+description = "Free Camera. Enables you to see buildings from a top-down perspective."
