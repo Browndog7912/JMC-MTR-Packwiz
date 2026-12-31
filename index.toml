@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/freecam.pw.toml"
-hash = "858b7118ce19537e0833360fbb636ff070639799a0d14b471e05aa834a8673c7"
+hash = "9e63e4fc6e7e0e33b80d87e6be9d8d8c525711a6d930a9f7e5fdd31e7aeedd6e"
 metafile = true
 
 [[files]]
@@ -277,7 +277,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "949f6bdf672e2f06e982eafc062d5494556bfe08302059cbba1cc5bf3787a6f7"
+hash = "3570ca23747b949590b90c21ec3e8e560b09d2ce82d9465238812a8b3457834c"
 metafile = true
 
 [[files]]
@@ -442,7 +442,7 @@ metafile = true
 
 [[files]]
 file = "mods/replaymod.pw.toml"
-hash = "8b1f5a4ddb33a561b5f7c8067c90da759bee5919e99275587a5d1799fe461064"
+hash = "213f40825872f05e1904f0e4a7a71f515c14bf7bbe7682f77ce1f8b29f502c06"
 metafile = true
 
 [[files]]
@@ -486,8 +486,18 @@ hash = "25b12077475991123996969e923d4c1f007d09c3782b41d695ba65ba29ff8660"
 metafile = true
 
 [[files]]
+file = "mods/worldedit.pw.toml"
+hash = "bd1dc13316e2aa9b56c89e7e974057f8da8d6bbfe707ba4210109fc612b782e3"
+metafile = true
+
+[[files]]
+file = "mods/worldeditcui-fabric.pw.toml"
+hash = "770baaf9ed64609a6d0824d8332f8b02b9c2631be3bc70a61460af473d7f2e1b"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "addda4a32aaae12b4a512cd724ebdf64e6f4f499f1ab6a09ad7239433336f834"
+hash = "12e45cc68d692ff8fcd860d26c17c57c0ba8c963e2181ae51ab5ad95b9b48687"
 metafile = true
 
 [[files]]
@@ -507,7 +517,7 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "22c02ada89e65c16cfce0a4c69f05e9dd56a085cbd4e4160ec57cdc4d78385b8"
+hash = "d948478b9c80ebb0204da0a471ceea57d1404c24be9ef593539f0abaa97f89b8"
 metafile = true
 
 [[files]]
