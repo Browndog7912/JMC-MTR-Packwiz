@@ -11,3 +11,7 @@ hash = "dc255bf916acca75c4bbf1df0ad45a944bbbf014c0246082c31df56d4fa8425d6ddecf1f
 [update.modrinth]
 mod-id = "Nv2fQJo5"
 version = "ReB0T2tK"
+
+[option]
+optional = true
+description = "Replay mod, lets you replay things. Used by content creators (Youtubers)"
