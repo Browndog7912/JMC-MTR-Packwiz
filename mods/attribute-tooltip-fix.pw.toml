@@ -1,0 +1,13 @@
+name = "Attribute Tooltip Fix"
+filename = "attributetooltipfix-fabric-1.20.1-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eRyV6EA3/versions/JF6u1nt2/attributetooltipfix-fabric-1.20.1-2.0.1.jar"
+hash-format = "sha512"
+hash = "698e7f052b081d136efffef0436174238442f84d261db04b0fb64925dbd1316aec4d32686ec111e7f6dda080c5806ad02e1f4c2cef02e07432ed7c7c974f46cd"
+
+[update]
+[update.modrinth]
+mod-id = "eRyV6EA3"
+version = "JF6u1nt2"

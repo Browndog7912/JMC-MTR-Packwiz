@@ -1,0 +1,13 @@
+name = "JMC MTR Server"
+author = "Browndog7912"
+version = "3.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f87a5cd7942cd718398c232635b6bb48fa2807d2d320cfb4bd3afb4db5f80698"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.20.1"
