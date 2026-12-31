@@ -11,3 +11,7 @@ hash = "3a7aa8af6a09d48b61267ec56d9d58509ed9dfe39a8430ebc1f9c5afff508be79b044a6f
 [update.modrinth]
 mod-id = "lfHFW1mp"
 version = "FkuIxcxV"
+
+[option]
+optional = true
+description = "Gives you a map of your world"
