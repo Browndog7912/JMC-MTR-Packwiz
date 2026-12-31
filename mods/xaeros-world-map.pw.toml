@@ -11,3 +11,7 @@ hash = "f8ad494c46ef1e557bf6ab68fbcbc409e25f4973725e0c2c4b8376e1e32ae66c494b4506
 [update.modrinth]
 mod-id = "NcUtCpym"
 version = "rjV8OOdS"
+
+[option]
+optional = true
+description = "Gives you a worldmap for your world"
