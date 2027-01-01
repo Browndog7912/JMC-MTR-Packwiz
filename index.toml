@@ -54,6 +54,16 @@ hash = "f912004cc3c195008c32edf5ad4108639eb36530221886034cdd03b7916a220a"
 metafile = true
 
 [[files]]
+file = "mods/cc-furniture.pw.toml"
+hash = "2de84b92727fe807c761e963944cd1b4b66af0abc82608dcaa709beeffd1bb41"
+metafile = true
+
+[[files]]
+file = "mods/cc-peripherals.pw.toml"
+hash = "82b0847965937440b5b53e051be77a0af528f4cd894780db3ba4bb8044b0fbf4"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "6fe60df72c8e240b3b0afab8ac678dac13caf8fe2f4a8acdc778005d33050f61"
 metafile = true
