@@ -6,19 +6,19 @@ hash = "6d594cf05b2eeef285655b6e5a3a2a97246fab1837beb3a8dad7becafc00b2b2"
 
 [[files]]
 file = "config/custom-hud/config.json"
-hash = "163291a4c70e1bd9ba894a22112be4a53ff9f1ce47066752547a8e9bdf33154e"
+hash = "5341894d18d4721753ca5dd5105eee8f91d3c0be0e26c678bd59b7fc6d385bd1"
 
 [[files]]
-file = "config/custom-hud/profiles/Example Profile.txt"
+file = "config/custom-hud/profile1.txt"
+hash = "7057a4fd5f8776c0c54b4205c118c8bf87c28269417f76be0d85400c1ab1b606"
+
+[[files]]
+file = "config/custom-hud/profile2.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/custom-hud/profiles/F3 Clone.txt"
+file = "config/custom-hud/profile3.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/custom-hud/profiles/MTR.txt"
-hash = "daf63b607ac46e180073fa5dd407668bd6166b4595df267222b3322100ec29ba"
 
 [[files]]
 file = "config/puzzle.json"

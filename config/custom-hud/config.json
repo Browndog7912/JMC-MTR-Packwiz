@@ -1,15 +1,5 @@
 {
-  "configVersion": 3,
-  "debugMode": false,
   "enabled": true,
-  "activeProfileName": "MTR",
-  "latestKnownVersion": "4.0.0",
-  "profiles": [
-    {
-      "name": "MTR",
-      "key": "key.keyboard.unknown",
-      "cycle": false
-    }
-  ],
-  "toggleBinds": []
+  "activeProfile": 1,
+  "latestKnownVersion": "3.1.4"
 }
