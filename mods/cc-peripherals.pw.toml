@@ -1,0 +1,11 @@
+name = "CC-Peripherals"
+filename = "cc-perfi.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Browndog7912/CC-Peripherals/releases/download/v1.1.0-alpha/cc-peripherals-fabric-1.20.1-1.0.0.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "7a5f89f45d68702bf2d54cbcfdced140edbbd4c3cc63964c20907fac31ce0ef8"
