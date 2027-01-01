@@ -3,9 +3,9 @@ filename = "cc-furniture.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Browndog7912/CC-Furniture/releases/download/v1.1.0-alpha/cc-furniture-1.0.0+1.20.1-fabric.jar"
+url = "https://github.com/Browndog7912/CC-Furniture/releases/download/v1.1.1-alpha/cc-furniture-1.0.0+1.20.1-fabric.jar"
 
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
 hash-format = "sha256"
-hash = "ad5b9a4f8705985bc82b498095aa006893d1dc0db7b065c6aea70eeda4fd96e9"
+hash = "9ca8e7a0db711e91466bc6cb6bab344e5cda6cb2cbed8ce550b083a54811b047"
