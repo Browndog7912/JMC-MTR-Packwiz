@@ -199,6 +199,11 @@ hash = "8864d9db797deb5f0d9c569d649b9d03533e0398df6856fed865a007bc49efbd"
 metafile = true
 
 [[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "493ed95320ee3cc9c2def86b9d0971c2ca4bb4215921c2a11208bee77d5dbfb5"
+metafile = true
+
+[[files]]
 file = "mods/indium.pw.toml"
 hash = "cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf"
 metafile = true
@@ -436,6 +441,11 @@ metafile = true
 [[files]]
 file = "mods/tianjin-metro.pw.toml"
 hash = "25b12077475991123996969e923d4c1f007d09c3782b41d695ba65ba29ff8660"
+metafile = true
+
+[[files]]
+file = "mods/tough-as-nails.pw.toml"
+hash = "a4acd311571559c158dcb90e8030289bf89942ede6efbba38f4f6096e2d2563d"
 metafile = true
 
 [[files]]
