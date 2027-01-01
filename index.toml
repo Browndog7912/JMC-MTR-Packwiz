@@ -6,91 +6,19 @@ hash = "6d594cf05b2eeef285655b6e5a3a2a97246fab1837beb3a8dad7becafc00b2b2"
 
 [[files]]
 file = "config/custom-hud/config.json"
-hash = "defb6aff3dcce965c8ddfee9047fc70ce396421d9a15228f35bb93edc6ba9c67"
+hash = "163291a4c70e1bd9ba894a22112be4a53ff9f1ce47066752547a8e9bdf33154e"
 
 [[files]]
 file = "config/custom-hud/profiles/Example Profile.txt"
-hash = "ac38bb641c0b6357bcc4c4ce18de83d9d80d642ac2f2a737cc80ad3c25d9fff3"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/custom-hud/profiles/F3 Clone.txt"
-hash = "fe7f40b0125df8acb5d2da031bb2e7836579b87fe8dda192e8ddbdc4b05ed90a"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/custom-hud/profiles/MyProfile.txt"
-hash = "6e97ee0c6c9e8b95efdcf9b6874eba763ced9a06a3ccdf13338f2c91308c7674"
-
-[[files]]
-file = "config/fancymenu/assets/0e745ddcaebaed2331e87bbe6208671488aef7cf.png"
-hash = "9fe54044123bf823256885c0f7857129ca959a2a8ab463fd29f301b8cb849be5"
-
-[[files]]
-file = "config/fancymenu/assets/54573f68b1187ae65a34928a43fb7b4799577489.png"
-hash = "bafaf36d600b91643878518759a44fa0fec44823914fbb34f78ce201692fb299"
-
-[[files]]
-file = "config/fancymenu/assets/minecraft.png"
-hash = "4b6f149bcc32bbe2b3e4b7b73f1ce7e7c9e7b297b5b9040eb5115aeef02e4926"
-
-[[files]]
-file = "config/fancymenu/custom_gui_screens.txt"
-hash = "7d4410bcfc1dcf3265c53842a57f0f9d95a07131d4de67116a9f65def0bcf54a"
-
-[[files]]
-file = "config/fancymenu/customizablemenus.txt"
-hash = "c7b0611cec2243f994bd54e8eb50a1d008a890c93131bcea7ca9618676083e7d"
-
-[[files]]
-file = "config/fancymenu/customization/death_screen_layout.txt"
-hash = "e3db677a011bf51844e1c9ee4bdecd93ff872b49d708a5dec32777b9ce7141e4"
-
-[[files]]
-file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "cd257453ae5d6f24463ea52d50b49e88614c2c1903a52fa45cb0f57907bed5fe"
-
-[[files]]
-file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
-hash = "cc792744bf21b7ecc3ee985ebd4f1846978d56713828df5568be11cb00c3b844"
-
-[[files]]
-file = "config/fancymenu/customization/level_loading_screen_layout.txt"
-hash = "c78de970b59e4069f437f78f39d593de5dff050f36f3e18efd5682d912aec04b"
-
-[[files]]
-file = "config/fancymenu/customization/options_screen_layout.txt"
-hash = "9de52afea360293053abc076efed945cdf3f634d91a0e4c2cba6cb2a4313769c"
-
-[[files]]
-file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "d8a07f34ad775d53b256ac83260e8098aa808899674203d684e48f21679dbf61"
-
-[[files]]
-file = "config/fancymenu/customization/universal_layout.txt"
-hash = "524dcc88f3f1a9d95caec201f9fb574190f88940fbb502ffa08978b9345bc389"
-
-[[files]]
-file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
-hash = "37e09cc4bce348c61efb02542dcc6e95a91607698b64627391c407933c57ee7b"
-
-[[files]]
-file = "config/fancymenu/legacy_checklist.txt"
-hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
-
-[[files]]
-file = "config/fancymenu/options.txt"
-hash = "b7646cead2244dca73d6a296d90dcaf7cfcbbb232de6f3b7958918fe795c21a6"
-
-[[files]]
-file = "config/fancymenu/ui_themes/dark.json"
-hash = "37104b7662bd2929a4d52d518fed576a993fe0979833d11d7c8e15da2da17f1a"
-
-[[files]]
-file = "config/fancymenu/ui_themes/light.json"
-hash = "9485218ff92634e63e1cb6cf0739b9177ddfeef0f5b8e2cc4863b398c0948dcb"
-
-[[files]]
-file = "config/fancymenu/user_variables.db"
-hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+file = "config/custom-hud/profiles/MTR.txt"
+hash = "daf63b607ac46e180073fa5dd407668bd6166b4595df267222b3322100ec29ba"
 
 [[files]]
 file = "config/puzzle.json"

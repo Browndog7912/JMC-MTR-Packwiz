@@ -2,11 +2,11 @@
   "configVersion": 3,
   "debugMode": false,
   "enabled": true,
-  "activeProfileName": "MyProfile",
+  "activeProfileName": "MTR",
   "latestKnownVersion": "4.0.0",
   "profiles": [
     {
-      "name": "MyProfile",
+      "name": "MTR",
       "key": "key.keyboard.unknown",
       "cycle": false
     }
