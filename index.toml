@@ -136,6 +136,11 @@ hash = "650c41afe472218943067b5fb4a2a28617171af85dafa7f1b933b5f142535487"
 metafile = true
 
 [[files]]
+file = "mods/chalk.pw.toml"
+hash = "e0fe3a15675b2f6ad147699a546a09bccd45492df57f721ffa524a2f5b380595"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "f0ebc6f7e537ee050f9df2d39ebd3897e20323b4a7b91c844d784ec123989859"
 metafile = true
@@ -451,6 +456,11 @@ hash = "0efe63ff58d62a614ca15bad8e5892bc07949c4edf99ffae397aa2b26ff17df7"
 metafile = true
 
 [[files]]
+file = "mods/scholar.pw.toml"
+hash = "ad39c57a51ad21829ff20371e836f864de3c1e661c3373265196649d4e81d74d"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "830270b8e5a34f5621720ae09c4cf716a65d8003a30d585c8b817aba1fde9ac8"
 metafile = true
@@ -463,6 +473,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "ecf8e1df2361e5f1d090f83eee16c449ff1021dfb2da46474a72726406d5d535"
+metafile = true
+
+[[files]]
+file = "mods/sooty-chimneys.pw.toml"
+hash = "851463daec365560be55a8e4c9a40f4e66caaf033ba06fa5c5f0a1804b8d92ea"
 metafile = true
 
 [[files]]
